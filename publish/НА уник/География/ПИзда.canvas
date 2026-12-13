@@ -1,10 +1,9 @@
 {
 	"nodes":[
-		{"id":"f0d5c94c01a41e83","type":"file","file":"remote-blog/publish/НА уник/География/Топографія Картографія.md","x":500,"y":-580,"width":1260,"height":1128},
-		{"id":"6675d9dadc25a6e2","type":"file","file":"remote-blog/publish/НА уник/География/ЗАГАЛЬНІ ГЕОГРАФІЧНОЇ ОБОЛОНКИ ЗЕМЛІ.md","x":-860,"y":-580,"width":1178,"height":1128}
+		{"id":"6675d9dadc25a6e2","type":"file","file":"remote-blog/publish/НА уник/География/ЗАГАЛЬНІ ГЕОГРАФІЧНОЇ ОБОЛОНКИ ЗЕМЛІ.md","x":-860,"y":-580,"width":1178,"height":1128},
+		{"id":"f0d5c94c01a41e83","type":"file","file":"remote-blog/publish/НА уник/География/Топографія Картографія.md","x":-2540,"y":-580,"width":1260,"height":1128}
 	],
 	"edges":[
-		{"id":"fef9f1e5fc371650","fromNode":"f0d5c94c01a41e83","fromSide":"left","toNode":"6675d9dadc25a6e2","toSide":"right"},
-		{"id":"adc72e2dd415d0ee","fromNode":"f0d5c94c01a41e83","fromSide":"left","toNode":"6675d9dadc25a6e2","toSide":"right"}
+		{"id":"fd80c6b0d9775514","fromNode":"f0d5c94c01a41e83","fromSide":"right","toNode":"6675d9dadc25a6e2","toSide":"left"}
 	]
 }
