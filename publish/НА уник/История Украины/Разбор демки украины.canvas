@@ -1,0 +1,33 @@
+{
+	"nodes":[
+		{"id":"d15683e408819f2b","type":"text","text":"### Эпоха «застоя» и диссидентское движение","x":-300,"y":-380,"width":311,"height":80,"color":"3"},
+		{"id":"0a98a6e55801886c","type":"text","text":"# Откуда в чехословакии комунисты????","x":514,"y":-370,"width":250,"height":140,"color":"#ff0000"},
+		{"id":"fd625517c6398254","type":"text","text":"### Володимир Щербицький","x":518,"y":400,"width":248,"height":80,"color":"#ff0000"},
+		{"id":"259c49fd64f1076e","type":"text","text":"**Хрущовська відлига** — поширена, але неформальна назва періоду історії [СРСР](https://uk.wikipedia.org/wiki/%D0%A1%D0%BE%D1%8E%D0%B7_%D0%A0%D0%B0%D0%B4%D1%8F%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D1%85_%D0%A1%D0%BE%D1%86%D1%96%D0%B0%D0%BB%D1%96%D1%81%D1%82%D0%B8%D1%87%D0%BD%D0%B8%D1%85_%D0%A0%D0%B5%D1%81%D0%BF%D1%83%D0%B1%D0%BB%D1%96%D0%BA \"Союз Радянських Соціалістичних Республік\"), що розпочався після смерті [Йосипа Сталіна](https://uk.wikipedia.org/wiki/%D0%A1%D1%82%D0%B0%D0%BB%D1%96%D0%BD_%D0%99%D0%BE%D1%81%D0%B8%D0%BF_%D0%92%D1%96%D1%81%D1%81%D0%B0%D1%80%D1%96%D0%BE%D0%BD%D0%BE%D0%B2%D0%B8%D1%87 \"Сталін Йосип Віссаріонович\") (початок [1950-х рр.](https://uk.wikipedia.org/wiki/1950-%D1%82%D1%96 \"1950-ті\") — друга половина [1960-х рр.](https://uk.wikipedia.org/wiki/1960-%D1%82%D1%96 \"1960-ті\")). Його характерними рисами були відхід від жорсткої сталінської тоталітарної системи, спроби її реформування в напрямку лібералізації, відносна демократизація, гуманізація політичного та громадського життя.","x":880,"y":-40,"width":443,"height":238,"color":"1"},
+		{"id":"656af2435ba013cf","type":"text","text":"### Історія Чорновіла","x":520,"y":-140,"width":246,"height":60,"color":"5"},
+		{"id":"00b3d4dba6bc937a","type":"text","text":"### Откуда Брежнев?","x":514,"y":220,"width":219,"height":80,"color":"#a83838"},
+		{"id":"16c29b628284df52","type":"text","text":"### Період \"Відлига\"","x":553,"y":79,"width":180,"height":80,"color":"1"},
+		{"id":"38dceb1ff1e1c14f","type":"text","text":"с 1921 года ","x":852,"y":-370,"width":148,"height":60,"color":"3"},
+		{"id":"19ba62c5647ee98e","type":"text","text":"Започаткував в Україні національно-визвольний рух шістдесятників","x":926,"y":-210,"width":257,"height":100,"color":"5"},
+		{"id":"4052b4ccb346438a","type":"file","file":"remote-blog/publish/НА уник/История Украины/Брежнев.md","x":926,"y":220,"width":494,"height":400,"color":"1"},
+		{"id":"5e3c4ebe7e90d3b4","type":"file","file":"remote-blog/publish/НА уник/История Украины/Володимир Щербицький.md","x":820,"y":680,"width":620,"height":500,"color":"#ff0066"},
+		{"id":"cd9c1af43ee674bc","type":"file","file":"remote-blog/publish/НА уник/История Украины/дисидент рух 1960 - 80.png","x":-900,"y":-300,"width":537,"height":676},
+		{"id":"97cfe84e644b715e","type":"file","file":"remote-blog/publish/НА уник/История Украины/Період Відлига.md","x":1420,"y":-210,"width":400,"height":400,"color":"1"},
+		{"id":"2ac1fd1d873943f4","type":"file","file":"remote-blog/publish/НА уник/История Украины/ИСТОРИЯ УКРАИНЫ.md","x":-300,"y":-200,"width":650,"height":600}
+	],
+	"edges":[
+		{"id":"8a2d7230c3eadb80","fromNode":"2ac1fd1d873943f4","fromSide":"right","toNode":"00b3d4dba6bc937a","toSide":"left"},
+		{"id":"9e98d550a2eeff1a","fromNode":"2ac1fd1d873943f4","fromSide":"right","toNode":"16c29b628284df52","toSide":"left"},
+		{"id":"e10f6a6b82e57633","fromNode":"2ac1fd1d873943f4","fromSide":"right","toNode":"0a98a6e55801886c","toSide":"left"},
+		{"id":"75f6b1d7df82f16c","fromNode":"2ac1fd1d873943f4","fromSide":"right","toNode":"656af2435ba013cf","toSide":"left"},
+		{"id":"37fb9897b795dfbb","fromNode":"2ac1fd1d873943f4","fromSide":"right","toNode":"fd625517c6398254","toSide":"left"},
+		{"id":"aeb5b28fea1e2200","fromNode":"16c29b628284df52","fromSide":"right","toNode":"259c49fd64f1076e","toSide":"left"},
+		{"id":"f8044065fdafb07d","fromNode":"656af2435ba013cf","fromSide":"right","toNode":"19ba62c5647ee98e","toSide":"left"},
+		{"id":"cb1e119395aeddb5","fromNode":"0a98a6e55801886c","fromSide":"right","toNode":"38dceb1ff1e1c14f","toSide":"left"},
+		{"id":"98e2e0337fbe5067","fromNode":"00b3d4dba6bc937a","fromSide":"right","toNode":"4052b4ccb346438a","toSide":"left"},
+		{"id":"bd4e1637ab6b6c1d","fromNode":"fd625517c6398254","fromSide":"right","toNode":"5e3c4ebe7e90d3b4","toSide":"left"},
+		{"id":"b2bc3aed41dde0ec","fromNode":"cd9c1af43ee674bc","fromSide":"right","toNode":"2ac1fd1d873943f4","toSide":"left"},
+		{"id":"51cfa89c21706267","fromNode":"259c49fd64f1076e","fromSide":"right","toNode":"97cfe84e644b715e","toSide":"left"},
+		{"id":"a4fa6976a8b77517","fromNode":"d15683e408819f2b","fromSide":"bottom","toNode":"2ac1fd1d873943f4","toSide":"top"}
+	]
+}

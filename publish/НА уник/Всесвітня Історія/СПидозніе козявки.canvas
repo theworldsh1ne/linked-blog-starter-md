@@ -1,0 +1,12 @@
+{
+	"nodes":[
+		{"id":"24ef79571cc9b7a4","x":-140,"y":-540,"width":780,"height":800,"type":"file","file":"remote-blog/publish/НА уник/Всесвітня Історія/ДЕРЖАВИ ПІВНІЧНОЇ АМЕРИКИ ТА ЗАХІДНОЇ ЄВРОПИ.md"},
+		{"id":"10172ccfe6921506","x":1102,"y":-28,"width":250,"height":60,"type":"text","text":""},
+		{"id":"a91c5288d9f98365","x":-1300,"y":-540,"width":760,"height":800,"type":"file","file":"remote-blog/publish/НА уник/Всесвітня Історія/ОБЛАШТУВАННЯ ПОВОЄННОГО СВІТУ.md"},
+		{"id":"5acbcdf9ac32abd0","x":1000,"y":-540,"width":820,"height":800,"type":"file","file":"remote-blog/publish/НА уник/Всесвітня Історія/ДЕРЖАВИ ЦЕНТРАЛЬНО-СХІДНОЇ ЄВРОПИ ТРАНСФОРМАЦІЙНІ ПРОЦЕСИ.md"}
+	],
+	"edges":[
+		{"id":"4e7da04559bdea52","fromNode":"a91c5288d9f98365","fromSide":"right","toNode":"24ef79571cc9b7a4","toSide":"left"},
+		{"id":"c69af251a33ad03e","fromNode":"24ef79571cc9b7a4","fromSide":"right","toNode":"5acbcdf9ac32abd0","toSide":"left"}
+	]
+}
