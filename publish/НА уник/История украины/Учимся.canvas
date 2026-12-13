@@ -11,9 +11,9 @@
 		{"id":"19ba62c5647ee98e","type":"text","text":"Започаткував в Україні національно-визвольний рух шістдесятників","x":926,"y":-210,"width":257,"height":100,"color":"5"},
 		{"id":"4052b4ccb346438a","type":"file","file":"remote-blog/publish/НА уник/История украины/Брежнев.md","x":926,"y":220,"width":494,"height":400,"color":"1"},
 		{"id":"5e3c4ebe7e90d3b4","type":"file","file":"remote-blog/publish/НА уник/История украины/Володимир Щербицький.md","x":820,"y":680,"width":620,"height":500,"color":"#ff0066"},
-		{"id":"cd9c1af43ee674bc","type":"file","file":"Pasted image 20261212224801.png","x":-900,"y":-300,"width":537,"height":676},
-		{"id":"97cfe84e644b715e","x":1420,"y":-210,"width":400,"height":400,"color":"1","type":"file","file":"remote-blog/publish/НА уник/История украины/Період Відлига.md"},
-		{"id":"2ac1fd1d873943f4","type":"file","file":"remote-blog/publish/НА уник/История украины/ИСТОРИЯ УКРАИНЫ.md","x":-300,"y":-230,"width":650,"height":600}
+		{"id":"cd9c1af43ee674bc","type":"file","file":"remote-blog/publish/НА уник/История украины/Pasted image 20261212224801.png","x":-900,"y":-300,"width":537,"height":676},
+		{"id":"97cfe84e644b715e","type":"file","file":"remote-blog/publish/НА уник/История украины/Період Відлига.md","x":1420,"y":-210,"width":400,"height":400,"color":"1"},
+		{"id":"2ac1fd1d873943f4","type":"file","file":"remote-blog/publish/НА уник/История украины/ИСТОРИЯ УКРАИНЫ.md","x":-300,"y":-200,"width":650,"height":600}
 	],
 	"edges":[
 		{"id":"8a2d7230c3eadb80","fromNode":"2ac1fd1d873943f4","fromSide":"right","toNode":"00b3d4dba6bc937a","toSide":"left"},
